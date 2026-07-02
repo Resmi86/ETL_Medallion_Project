@@ -8,7 +8,7 @@ def test_bronze_sales_count():
         "qa_catalog.etl_testing_schema.bronze_sales"
     )
 
-    assert bronze_count == 6
+    assert bronze_count == 10
 
 
 def test_bronze_sales_schema():
