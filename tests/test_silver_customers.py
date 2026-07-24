@@ -1,8 +1,6 @@
 from utils.databricks_reader import get_table_count
-from utils.databricks_reader import get_table_schema
 from utils.databricks_reader import get_filtered_count
 from utils.databricks_reader import get_column_names
-
 
 
 def test_silver_customer_nulls():

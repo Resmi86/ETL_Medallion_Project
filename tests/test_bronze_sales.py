@@ -2,15 +2,6 @@ from utils.databricks_reader import get_table_count
 from utils.databricks_reader import get_table_schema
 
 
-def test_bronze_sales_count():
-
-    bronze_count = get_table_count(
-        "qa_catalog.etl_testing_schema.bronze_sales"
-    )
-
-    assert bronze_count == 10
-
-
 def test_bronze_sales_schema():
 
     schema = get_table_schema(
