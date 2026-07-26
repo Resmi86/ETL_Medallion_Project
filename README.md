@@ -4,7 +4,7 @@
 
 This is a **self-initiated ETL Automation Testing project** developed to gain hands-on experience in testing modern data engineering pipelines.
 
-The project simulates an end-to-end ETL pipeline using the **Medallion Architecture (Bronze and Silver layers)** in Databricks. Incremental sales data is appended to the Bronze layer, transformed using business rules, and loaded into the Silver layer using **Delta Lake MERGE** operations. An automated testing framework built with **PyTest, PySpark, and Spark SQL** validates the ETL pipeline by verifying data quality, business transformations, incremental processing, and reconciliation.
+The project simulates an end-to-end ETL pipeline using the **Medallion Architecture (Bronze and Silver layers)** in Databricks. Incremental sales data is appended to the Bronze layer, transformed using business rules, and loaded into the Silver layer using **Delta Lake MERGE** operations. An automated testing framework built with **PyTest,  and Spark SQL** validates the ETL pipeline by verifying data quality, business transformations, incremental processing, and reconciliation.
 
 ---
 
